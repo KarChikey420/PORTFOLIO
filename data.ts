@@ -124,9 +124,11 @@ export const experience: Experience[] = [
     company: "MV Altios",
     duration: "May 2026 - Present",
     description: `
-      Architected and delivered the Schülke Web Tool using C# and ASP.NET, streamlining client data management for 50+ internal users and cutting report generation time by 40%.||
-      Engineered Python automation scripts for Microsoft Outlook, automating email triage, data extraction, and alert notifications — eliminating 10+ hours/week of repetitive manual work.||
-      Designed and deployed UiPath RPA workflows automating 10+ SAP business processes, reducing manual processing time by 60% with zero critical failures across 500+ executions.
+      Contributed to NEO AI, an Azure-hosted enterprise AI assistant for secure document retrieval and question answering, leveraging Azure OpenAI, SharePoint, PostgreSQL, pgvector, and RAG with permission-aware document retrieval.||
+      Maintained and supported an enterprise C#/ASP.NET web application used by 50+ users, investigating application issues, debugging backend functionality, and supporting reliable business operations.||
+      Worked with SQL Server, stored procedures, and database queries to investigate data-related issues, validate report outputs, and support enterprise reporting requirements.||
+      Automated 10+ SAP Business One workflows using Python and UiPath, reducing manual processing time by 60%.||
+      Developed AI-powered document intelligence solutions using PaddleOCR and Qwen2.5, and designed GraphRAG workflows using Neo4j for enterprise information retrieval.
     `
   },
   {
