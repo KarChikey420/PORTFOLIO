@@ -44,8 +44,8 @@ export const personalInfo: PersonalInfo = {
   name: "Kartikey Negi",
   title: "Software Engineer",
   email: "kartikeynegi2002@gmail.com",
-  resumeUrl: "https://drive.google.com/file/d/18jZbNUVaqKfl95wsUQYKMDsRegp2sKvi/view?usp=sharing",
-  resumeFilename: "Kartikey_negi_Resume.pdf"
+  resumeUrl: "https://drive.google.com/file/d/157WkYyoKK-KpDAzTq13D_D-VhhD8HyJR/view?usp=sharing",
+  resumeFilename: "KartikeyNegi.pdf"
 };
 
 // Social links data
@@ -76,9 +76,9 @@ export const socialLinks: SocialLink[] = [
   },
   {
     name: "Resume",
-    href: "https://drive.google.com/file/d/18jZbNUVaqKfl95wsUQYKMDsRegp2sKvi/view?usp=sharing",
+    href: personalInfo.resumeUrl,
     icon: FileTextIcon,
-    download: "https://drive.google.com/file/d/18jZbNUVaqKfl95wsUQYKMDsRegp2sKvi/view?usp=sharing"
+    download: personalInfo.resumeFilename
   }
 ];
 
